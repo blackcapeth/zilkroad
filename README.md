@@ -13,7 +13,7 @@ A short arcade run themed on shielded transfers. Move your caravan between three
 3. Scoring:
    - silk that reaches your lane: **+10**;
    - a checkpoint beam that reaches your lane: **−8** (the score never goes below 0).
-4. The run lasts 32 seconds. At the end you see how much silk you carried, and you can **run again**.
+4. The run lasts 32 seconds. At the end you see how much silk you carried and your best run on this device, and you can **run again**. The best score is kept in your browser only.
 
 ## Run it locally
 

@@ -144,7 +144,7 @@
 
     <div class="overlay hidden" id="overlay-end">
       <div class="avatar-wrap"><canvas id="sealCanvas" width="180" height="180"></canvas></div>
-      <p class="lede">passage complete<br><b id="finalScore"></b></p>
+      <p class="lede">passage complete<br><b id="finalScore"></b><br><span id="bestScore"></span></p>
       <button class="btn" id="retryBtn">run again</button>
     </div>
   </div>
@@ -307,6 +307,12 @@
     clearTimeout(endHandle);
     clearItems();
     document.getElementById('finalScore').textContent = score + ' silk carried';
+    var best = score;
+    try {
+      best = Math.max(score, Number(localStorage.getItem('zilkroad_best')) || 0);
+      localStorage.setItem('zilkroad_best', String(best));
+    } catch(e){}
+    document.getElementById('bestScore').textContent = (score > 0 && score === best ? 'new best on this device' : 'best on this device: ' + best);
     document.getElementById('overlay-end').classList.remove('hidden');
     drawSeal();
   }
