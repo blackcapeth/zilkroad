@@ -211,6 +211,7 @@
   document.getElementById('rightBtn').addEventListener('click', function(){ moveLane(1); });
   document.addEventListener('keydown', function(e){
     if (!running) return;
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') e.preventDefault();
     if (e.key === 'ArrowLeft') moveLane(-1);
     if (e.key === 'ArrowRight') moveLane(1);
   });
